@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Any website, full screen, without the ads.</string>
+    <string name="search_hint">Type a website or search…</string>
+    <string name="open">Open</string>
+    <string name="favorites">My websites</string>
+    <string name="tips">Remote: arrows move the pointer · OK clicks · Up at the top of a page (or Menu) opens the toolbar · Back goes back · Play/Pause, Rewind and Fast-forward control the video. Hold OK on a saved website to rename, move or remove it.</string>
+    <string name="add_tile">+  Add website</string>
+    <string name="add_site">Save a website</string>
+    <string name="edit_site">Edit website</string>
+    <string name="site_name">Name</string>
+    <string name="site_address">Website address</string>
+    <string name="save_plain">Save</string>
+    <string name="menu_open">Open</string>
+    <string name="menu_edit">Rename / change address</string>
+    <string name="menu_first">Move to the front</string>
+    <string name="menu_remove">Remove</string>
+    <string name="back">Back</string>
+    <string name="reload">Reload</string>
+    <string name="home">Home</string>
+    <string name="go">Go</string>
+    <string name="theater">Theater mode</string>
+    <string name="theater_exit">Exit theater</string>
+    <string name="pointer_on">Pointer: on</string>
+    <string name="pointer_off">Pointer: off</string>
+    <string name="save">★ Save</string>
+    <string name="ads_blocked">Ads blocked: %d</string>
+    <string name="tile_text">%1$s\n%2$s</string>
+</resources>
